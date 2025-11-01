@@ -16,8 +16,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
 
+import java.util.List;
 import java.util.concurrent.ExecutionException;
-import java.util.concurrent.TimeUnit;
 
 @RestController
 @RequestMapping("/user")
@@ -113,6 +113,18 @@ public class UserController {
             throw new BadRequestException("积分必须大于0");
         }
         userService.increasePoints(points);
+    }
+
+    @GetMapping("/pointsRank")
+    public List<UserDto> pointsRank(@RequestParam Long id) {
+
+        return userService.getPointsRank(id);
+    }
+
+    @GetMapping("/AllPointsRank")
+    public List<UserDto> pointsRank() {
+
+        return userService.getAllPointsRank();
     }
 
     @GetMapping("/validCode/email")

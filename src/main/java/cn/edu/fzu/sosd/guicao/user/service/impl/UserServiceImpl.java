@@ -18,6 +18,7 @@ import org.springframework.dao.DuplicateKeyException;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
+import java.util.List;
 
 @Service
 public class UserServiceImpl implements UserService {
@@ -207,5 +208,15 @@ public class UserServiceImpl implements UserService {
             return lastRecord.getContinuousDays();
         }
         return 0;
+    }
+
+    @Override
+    public List<UserDto> getPointsRank(Long id) {
+        return List.of();
+    }
+
+    @Override
+    public List<UserDto> getAllPointsRank() {
+        return List.of();
     }
 }

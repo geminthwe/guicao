@@ -3,6 +3,8 @@ package cn.edu.fzu.sosd.guicao.user.service;
 import cn.dev33.satoken.stp.SaTokenInfo;
 import cn.edu.fzu.sosd.guicao.user.dto.*;
 
+import java.util.List;
+
 public interface UserService {
     void createUser(CreateUserReq req);
 
@@ -21,4 +23,8 @@ public interface UserService {
     String signIn(Long userId);
 
     Integer getContinuousDays(Long userId);
+
+    List<UserDto> getPointsRank(Long id);
+
+    List<UserDto> getAllPointsRank();
 }

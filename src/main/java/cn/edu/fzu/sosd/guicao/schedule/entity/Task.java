@@ -17,6 +17,9 @@ public class Task {
     @TableField("area")
     private String area;
 
+    @TableField("duration")
+    private String duration;
+
     @TableField(value = "create_time", fill = FieldFill.INSERT)
     private Date createTime;
 
