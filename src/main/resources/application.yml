@@ -52,5 +52,5 @@ email:
 
 sms:
   config:
-    AccessKeyID: LTAI5tQHsG23MBt62wzMGj62
-    AccessKeySecret: YJLUtU3pu5leD2uA4OoAy6g8Q446pI
+    AccessKeyID:
+    AccessKeySecret:
